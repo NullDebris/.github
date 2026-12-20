@@ -1,5 +1,6 @@
 # Nothing Phone (3a) / (3a) Pro (Asteroids) Development
 
+### ⚠️ I no longer own the device. Do not expect updates to any repositories here.
 
 ## Manifests
 [Lineage 24.0 - Kernel 6.1](https://github.com/NullDebris/manifest/blob/main/asteroids-6.1-lineage-24.0.xml)
